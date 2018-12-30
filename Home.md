@@ -10,7 +10,7 @@ When compiling and running the code **visual studio** should be used, therefore 
 `Final/Client/Client.sln`\
 `Final/Server/Server.sln`
 
-To run these, open each project in visual studio and run using **Local Windows Debugger**. Alternatively you can just run the exe-files within the release folders of both the client and the server.
+To run these, open each project in visual studio and run using **Local Windows Debugger**. Alternatively you can just run the exe-files within the release folders of both the client and the server. The server should be run first, to prevent the client from timing out.
 
 `Final/Client/Release/Client.exe`\
 `Final/Server/Release/Server.exe`

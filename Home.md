@@ -15,6 +15,8 @@ To run these, open each project in visual studio and run using **Local Windows D
 `Final/Client/Release/Client.exe`\
 `Final/Server/Release/Server.exe`
 
+**NOTICE:** The server and client must be run on the same computer since the client is trying to connect to localhost.
+
 ### Why Visual Studio?
 
 The reason we are using Visual Studio for this project is that it was the only program which would compile the code correctly on all computers. With the pragma comment seemingly being the problem giving an error using most other compilers.  
